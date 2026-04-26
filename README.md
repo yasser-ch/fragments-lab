@@ -59,24 +59,8 @@ L'interface adopte un style **Glassmorphism × Cosmos** : fond sombre, cartes tr
 
 ## 🗂️ Structure du projet
 
-app/src/main/
-├── java/com/example/fragments_lab/
-│   ├── MainActivity.java       # Activité principale + navigation
-│   ├── FragmentOne.java        # Fragment Mission
-│   └── FragmentTwo.java        # Fragment Propulsion
-└── res/
-├── layout/
-│   ├── activity_main.xml
-│   ├── fragment_one.xml
-│   └── fragment_two.xml
-├── drawable/
-│   ├── bg_glass_card.xml
-│   ├── bg_tab_container.xml
-│   ├── bg_tab_active.xml
-│   └── bg_button_cosmos.xml
-└── values/
-├── colors.xml
-└── themes.xml
+<img width="423" height="324" alt="image" src="https://github.com/user-attachments/assets/1e5fa012-7c60-4848-8ae1-c9cb535d1987" />
+
 
 ---
 
