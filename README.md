@@ -82,5 +82,5 @@ git clone https://github.com/tonnom/fragments-lab.git
 - **MaterialComponents** (thème)
 - **FragmentManager / FragmentTransaction**
 
-##Auteur
+## 👨‍💻 Auteur
 Yasser Chettour Étudiant en Ingénierie Cybersécurité à l'École Nationale des Sciences Appliquées de Marrakech,Université Cadi Ayyad.
