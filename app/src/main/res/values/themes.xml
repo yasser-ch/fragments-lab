@@ -1,0 +1,12 @@
+<resources>
+    <style name="Theme.FragmentsLab" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/neon_purple</item>
+        <item name="colorPrimaryVariant">@color/cosmos_mid</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:windowBackground">@color/cosmos_deep</item>
+        <item name="colorSurface">@color/cosmos_mid</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:statusBarColor">@color/cosmos_deep</item>
+        <item name="android:navigationBarColor">@color/cosmos_deep</item>
+    </style>
+</resources>
